@@ -1,1 +1,2 @@
-* [My Terminal Prompt](https://github.com/fitztrev/shuttle/wiki/My-Terminal-Prompt)
+* [fitztrev's Terminal Configuration](https://github.com/fitztrev/shuttle/wiki/My-Terminal-Prompt)
+* [Run commands directly from command line](https://github.com/fitztrev/shuttle/wiki/Launch-shuttle.json-commands-from-command-line)
