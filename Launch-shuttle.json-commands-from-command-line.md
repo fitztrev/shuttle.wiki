@@ -1,4 +1,4 @@
-There is also a terminal version available of the shuttle client. The terminal version uses the same `.shuttle.json` configuration file.
+@hendricius has created a terminal version of the shuttle client. [shuttle_cli](https://github.com/hendricius/shuttle-cli) uses the same `.shuttle.json` configuration file.
 
 ```
 $ shuttle
