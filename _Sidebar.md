@@ -16,3 +16,4 @@ Resources
 
 Translations
 -
+* Lorem Ipsum
