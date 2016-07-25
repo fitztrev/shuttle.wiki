@@ -1,0 +1,1 @@
+*This is an example page that shows translators how to format the wiki in another language*
