@@ -4,7 +4,10 @@
 Documentation
 -
 * About Shuttle
-* Settings
+* Settings and Configuration
+  * Global Settings
+  * Command Settings
+  * SSH Config file
 
 Resources
 -
