@@ -1,1 +1,1 @@
-[Releases](https://github.com/fitztrev/shuttle/releases) | [Contributors](https://github.com/fitztrev/shuttle/graphs/contributors) | [Home Page](http://fitztrev.github.io/shuttle/)
+[Releases](https://github.com/fitztrev/shuttle/releases) | [Contributors](https://github.com/fitztrev/shuttle/graphs/contributors) | [Project Home Page](http://fitztrev.github.io/shuttle/)
