@@ -1,4 +1,4 @@
-![shuttle icon](https://github.com/fitztrev/shuttle/blob/master/Shuttle/StatusIcon.png) [Home](https://github.com/fitztrev/shuttle/wiki)
+![shuttle icon](https://github.com/fitztrev/shuttle/blob/master/Shuttle/StatusIcon.png) [Wiki Home](https://github.com/fitztrev/shuttle/wiki)
 -
 
 Documentation
