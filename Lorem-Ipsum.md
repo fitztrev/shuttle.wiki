@@ -1,1 +1,1 @@
-*This is an example page that shows translators how to format the wiki in another language*
+*To make page creation easier you will only make one page and all content will be translated in that page.This is an example page that shows translators how to format the wiki in another language.* 
