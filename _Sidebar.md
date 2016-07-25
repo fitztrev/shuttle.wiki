@@ -16,4 +16,4 @@ Resources
 
 Translations
 -
-* [Lorem Ipsum](https://github.com/fitztrev/shuttle/wiki/Lorem-Ipsum)
+* [Lorem Ipsum - example page](https://github.com/fitztrev/shuttle/wiki/Lorem-Ipsum)
