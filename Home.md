@@ -1,5 +1,4 @@
-![shuttle icon](https://github.com/fitztrev/shuttle/blob/master/Shuttle/StatusIcon%402x.png) **Shuttle** - *A simple SSH shortcut menu for macOS*
-
+**Shuttle** - *A simple SSH shortcut menu for macOS*
 ***
 
 #Documentation
