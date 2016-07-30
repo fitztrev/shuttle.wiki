@@ -1,3 +1,5 @@
+_To make page creation easier you will only make one page and all content will be translated in that page. This is an example page that shows translators how to format the wiki in another language._
+
 **Shuttle** - *A simple SSH shortcut menu for macOS*
 
 #Documentation
@@ -242,4 +244,3 @@ Make sure to rehash your environment:
 
 
 The source of the gem can be found at: https://github.com/hendricius/shuttle-cli
----
