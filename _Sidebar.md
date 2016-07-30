@@ -3,7 +3,7 @@
 
 Documentation
 -
-* About Shuttle
+* [About Shuttle](https://github.com/fitztrev/shuttle/wiki/What-is-shuttle-and-what-can-I-do-with-it%3F)
 * [Settings and Configuration](https://github.com/fitztrev/shuttle/wiki/Settings-and-Configuration)
   * [Global Settings](https://github.com/fitztrev/shuttle/wiki/Global-Settings)
   * [Command Settings](https://github.com/fitztrev/shuttle/wiki/Command-Settings)
