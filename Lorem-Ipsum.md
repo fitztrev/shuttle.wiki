@@ -22,43 +22,43 @@ možeš...
 
 ## Što su JSON putanju promena
 
-U kući kataloga kreirati datoteku koja se zove '''~/.shuttle.path '''
+U kući kataloga kreirati datoteku koja se zove ```~/.shuttle.path```
 U ovoj datoteci treba da bude jedan red, putanja do datoteke postavki što su JSON.
 
 ##Global postavke
 _Global postavke se mogu zameniti komandu nivoa u postavkama. Koristi globalne postavke promijeniti stvari za sve komande, kao što su teme i kako otvoriti windows. _
-### '''"Uređivač": "Vrednost",'' '
-_This menja aplikaciju koja otvara settings.json za uređivanje (globalna postavka) _
+### ```"Uređivač": "Vrednost",```
+_This menja aplikaciju koja otvara settings.json za uređivanje (globalna postavka)_
 
 Moguće vrednosti su ```podrazumevani```, ```nano```, ```Vaj```, ```vim``` ili bilo koji terminal baziran urednik.
 ```podrazumevani``` otvara settings.json u kakav god app je registrovan kao podrazumevani za proširenje ```.json````
 ```
 "urednik": "vim",
 ```
-otvorila bi '''~/.shuttle.json ''' u vim
+otvorila bi ```~/.shuttle.json``` u vim
 
 ----
 
-### '''"launch_at_login": vrednost,'' '
-_This vam omogućava da označi shuttle.app za automatsko pokretanje (globalna postavka) _
+### ```"launch_at_login": vrednost,```
+_This vam omogućava da označi shuttle.app za automatsko pokretanje (globalna postavka)_
 
-Moguće vrednosti su ''' istina ''' ili ''' laћne '''
-
-----
-
-### '''"terminal": "Vrednost",'' '
-_This vam omogućava da postavite podrazumevane terminala (globalna postavka) _
-
-Moguće vrednosti su '''Terminal.app ''' ili '''iTerm '''
+Moguće vrednosti su ```istina``` ili ```laћne```
 
 ----
 
-### '''"iTerm_version": "Vrednost",'' '
+### ```"terminal": "Vrednost",```
+_This vam omogućava da postavite podrazumevane terminala (globalna postavka)_
+
+Moguće vrednosti su ```Terminal.app``` ili ```iTerm```
+
+----
+
+### ```"iTerm_version": "Vrednost",```
 _This menja applescripts iTerm (globalna postavka) _
 
-Moguće vrednosti su ''' nasleđenu ''' ili ''' stabilan ''' ili ''' noжu '''
+Moguće vrednosti su ```nasleđenu``` ili ```stabilan``` ili ```noжu```
 
-** Ako '''terminal ''' je postavljen na '''iTerm ''' Ova postavka je obavezna **
+** Ako ```terminal``` je postavljen na '''iTerm ''' Ova postavka je obavezna **
 
 '''"iTerm_version": "zastarelog",'' ' ciljanje iTerm 2.14
 
