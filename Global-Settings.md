@@ -1,4 +1,5 @@
 ### Global settings
+_Global settings can be overwritten command level settings. Use Global settings to change things for all commands, like themes and how windows open._
 #### ```"editor": "VALUE",```
 _This changes the app that opens settings.json for editing (Global Setting)_
 
