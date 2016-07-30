@@ -199,7 +199,7 @@ Host gandalf
         # shuttle.name = work/servers/web01 (webserver)
         HostName user@web01.example.com
 ```
-
+---
 #Resources
 ## fitztrev's Terminal Configuration
 Many people ask me how I have my terminal setup to get the colors and such.
@@ -207,7 +207,7 @@ Many people ask me how I have my terminal setup to get the colors and such.
 I use iTerm2 (with Solarized theme), zsh, and Oh My Zsh (with the agnoster theme). I keep all my dotfiles and such [here](https://github.com/fitztrev/trevdev) if you'd like to see.
 
 ![](http://i.imgur.com/1Kz0PS1.png)
-
+---
 ## Run commands directly from command line
 @hendricius has created a terminal version of the shuttle client. [shuttle_cli](https://github.com/hendricius/shuttle-cli) uses the same `.shuttle.json` configuration file.
 
@@ -242,3 +242,4 @@ Make sure to rehash your environment:
 
 
 The source of the gem can be found at: https://github.com/hendricius/shuttle-cli
+---
