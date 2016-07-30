@@ -10,4 +10,4 @@ In this file should be a single line with the path to the JSON settings file.
 
 ##[Global Settings](https://github.com/fitztrev/shuttle/wiki/Global-Settings)
 
-##Command Settings
+##[Command Settings](https://github.com/fitztrev/shuttle/wiki/Command-Settings)
