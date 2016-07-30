@@ -1,6 +1,4 @@
-_To olakšavaju kreiranja stranice samo će da napravim jednu stranicu i sav sadržaj koji će biti preveden na toj stranici. Ovo je jedan primer stranicu koja prikazuje prevodilaca kako biste oblikovali wiki na drugom jeziku. _
-
-** Shuttle ** - * jednostavna SSH priručnog menija za macOS *
+**Shuttle** - *jednostavna SSH priručnog menija za macOS*
 
 #Documentation
 ##What je šatl?
