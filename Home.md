@@ -1,8 +1,8 @@
 **Shuttle** - *A simple SSH shortcut menu for macOS*
 
 #Documentation
-* What is shuttle and what can I do with it?
-* Settings and Configuration
+* [What is shuttle and what can I do with it?](https://github.com/fitztrev/shuttle/wiki/What-is-shuttle-and-what-can-I-do-with-it%3F)
+* [Settings and Configuration](https://github.com/fitztrev/shuttle/wiki/Settings-and-Configuration)
 
 #Resources
 * [fitztrev's Terminal Configuration](https://github.com/fitztrev/shuttle/wiki/My-Terminal-Prompt)
