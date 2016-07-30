@@ -9,4 +9,6 @@
 * [Run commands directly from command line](https://github.com/fitztrev/shuttle/wiki/Launch-shuttle.json-commands-from-command-line)
 
 #Translations
+* [English Template](https://github.com/fitztrev/shuttle/wiki/English-Template)
 * [Lorem Ipsum - example page](https://github.com/fitztrev/shuttle/wiki/Lorem-Ipsum)
+
