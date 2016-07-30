@@ -8,6 +8,6 @@
 In your home directory create a file called ```~/.shuttle.path```
 In this file should be a single line with the path to the JSON settings file. 
 
-##Global Settings
+##[Global Settings](https://github.com/fitztrev/shuttle/wiki/Global-Settings)
 
 ##Command Settings
