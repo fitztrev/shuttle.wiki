@@ -1,5 +1,5 @@
 #What is shuttle?
-Shuttle is an app which mainly launches terminal based commands. Commands live in the shuttle.json file. 
+Shuttle is an app which mainly launches terminal based commands. Commands live in the shuttle.json file. Shuttle was created by [Trevor Fitzgerald](https://github.com/fitztrev) and inspired by [SSHMenu](http://sshmenu.sourceforge.net/), the GNOME applet for Linux.
 
 #What can I do with it?
 You can...
