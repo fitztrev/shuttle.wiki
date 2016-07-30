@@ -1,4 +1,4 @@
-Capsule * - A simplex SSH Brevis Menu macos *
+**Capsule** *- A simplex SSH Brevis Menu macos*
 
 #Documentation
 ## Quid est, quod succiditur?
