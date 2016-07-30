@@ -17,8 +17,8 @@ Radii valde customizable. Fenestram titulo proposito suo quisque potest. Vide [s
 
 ## Installation
 
-Download 1 [shuttle] (http://fitztrev.github.io/shuttle/)
-2. Effingo in Games
+*Download 1 [shuttle] (http://fitztrev.github.io/shuttle/)
+*2. Effingo in Games
 
 ## Semita JSON Mutationem
 
