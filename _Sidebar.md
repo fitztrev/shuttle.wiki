@@ -16,4 +16,5 @@ Resources
 
 Translations
 -
+* [English Template](https://github.com/fitztrev/shuttle/wiki/English-Template)
 * [Lorem Ipsum - example page](https://github.com/fitztrev/shuttle/wiki/Lorem-Ipsum)
