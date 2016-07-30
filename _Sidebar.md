@@ -4,7 +4,7 @@
 Documentation
 -
 * About Shuttle
-* Settings and Configuration
+* [Settings and Configuration](https://github.com/fitztrev/shuttle/wiki/Settings-and-Configuration)
   * [Global Settings](https://github.com/fitztrev/shuttle/wiki/Global-Settings)
   * [Command Settings](https://github.com/fitztrev/shuttle/wiki/Command-Settings)
   * [SSH Config file](https://github.com/fitztrev/shuttle/wiki/SSH-Config-File-Settings)
