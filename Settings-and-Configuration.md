@@ -1,3 +1,13 @@
-#Global Settings
+## Installation
 
-#Command Settings
+1. Download [Shuttle](http://fitztrev.github.io/shuttle/)
+2. Copy to Applications
+
+## JSON Path Change
+
+In your home directory create a file called ```~/.shuttle.path```
+In this file should be a single line with the path to the JSON settings file. 
+
+##Global Settings
+
+##Command Settings
