@@ -132,3 +132,112 @@ Gde je vrednost je komandu ili skriptu.
 Bi da potraži ssh procese.
 
 ----
+### '''"ime": "Vrednost" '''
+_This postavlja tekst koji će se pojaviti u љatlove padajućeg menija. (Komanda postavljanje) _
+
+Bili je vrednost tekst koji želite da vidite u padajućeg menija za ovu komandu.
+```
+"ime": "SSH na moj wordpress blog"
+```
+
+Ovu vrednost možete postaviti naslov terminal prozor ako '''"Naslov": "Vrednost" ''' nije postavljena.
+
+----
+
+### '''"inTerminal": "Vrednost",'' '
+_This postavlja kako komanda će se otvoriti u prozoru terminala. (Komanda postavljanje) _
+
+Moguće vrednosti su ''' nova ''', ''' kartica ''', ili ''' trenutni '''
+
+''' nova ''' otvara komandu u novi prozor terminala.
+
+''' kartica ''' otvara komandu u aktivni prozor terminala na novoj kartici.
+
+''' trenutni ''' otvara komande u aktivnom terminal prozor.
+
+Kada koristite pomoću ''' trenutni ''' preporučujem da prelamanja komandu u neki korisnički unos ovako:
+
+```
+Echo "da li si ti siguran y/n"; čitanje siguran; Ako ["$sure" == "y"]; a onda eho "pokretanje komande" # ps aux | grep [s] sr; drugi eho "izlaska iz..."; Fi
+```
+
+Radi ovo iz predostrožnosti, kako bi mogli da pokrene komandu na naopako domaćin se.
+
+----
+
+### '''"teme": "Vrednost",'' '
+_This postavlja na temu za prozor terminala. (Komanda postavljanje) _
+
+Moguće vrednosti su imena profila za iTerm ili OS X Terminal.
+
+Ako '''"teme" ''' nije postavljena i '''"default_theme" ''' nije postavljena onda shuttle prolazi profil '''Default ''' za iTerm i profil ''' osnovne ''' za OS X terminala.
+
+----
+
+### '''"Naslov": "Vrednost" '''
+_This postavlja tekst koji će se pojaviti na naslovnoj traci na terminal. (Komanda postavljanje) _
+
+Gde je vrednost tekst koje želite da postavite u naslovnoj traci terminalima.
+
+Ako ''' naslov ''' nedostaje shuttle koristi ime u meniju i postavlja ovo kao ''' naslov '''
+
+Postavke datoteke Config ##SSH
+** Dodatne ssh config prilagođavanja **
+### Ugnežđena menije za ' ~ / .ssh/config ' domaćini
+
+### Da kreirate stavku menija na "poslu" > "serveri" > "web01"
+
+```
+Voditelj posla/serveri/web01
+Ime hosta user@web01.example.com
+```
+\-* ili *-
+
+```
+Gandalf domaćina
+# shuttle.name = posao/serveri/web01 (webserver)
+Ime hosta user@web01.example.com
+```
+---
+#Resources
+## fitztrev je Terminal konfiguracije
+Mnogi me pitaju kako imam moj terminal podešavanje da se boje, i tako.
+
+Koristim iTerm2 (sa Solarized teme), zsh i Oh My Zsh (sa agnoster tema). Držim sve moje dotfiles i takva [ovde] (https://github.com/fitztrev/trevdev) ako želite da vidite.
+
+! [] (http://i.imgur.com/1Kz0PS1.png)
+---
+## Izvršavanja komande direktno iz komandne linije
+@hendricius je napravio verziju na terminal šatl klijent. [shuttle_cli] (https://github.com/hendricius/shuttle-cli) koristi isti '. shuttle.json' datoteku za konfiguraciju.
+
+```
+$ šatl
++--------+---------------------------------------------------------------------+
+| broj | name | command |
++--------+----------------------+-----------------------------------------------+
+| 1 | ZEIT.io | Ssh foo@zeit.io |
+| 2 | Klijent X | Ssh bar@bar.com |
+| 3 | Trapserver | Ssh trap@trap.com |
++--------+----------------------+-----------------------------------------------+
+
+Unesite broj obeleživač za povezivanje:
+3 dolara
+
+povezivanje...
+```
+
+
+## Instalacije
+
+Morate 'rubin ' instaliran 2 na tvoj mac. Ako nemate to, pogledajte [rbenv] (https://github.com/sstephenson/rbenv) i [Rubi-izgradnju] (https://github.com/sstephenson/ruby-build)
+
+Sami ga instalirati kao:
+
+$ dragulj instaliranje shuttle_cli
+
+Uverite se da ponavljamo vaše okruženje:
+
+Ponavljamo $ rbenv
+
+
+Izvor gem možete pronaći na: https://github.com/hendricius/shuttle-cli
