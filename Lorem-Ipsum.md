@@ -58,63 +58,63 @@ _This menja applescripts iTerm (globalna postavka) _
 
 Moguće vrednosti su ```nasleđenu``` ili ```stabilan``` ili ```noжu```
 
-** Ako ```terminal``` je postavljen na '''iTerm ''' Ova postavka je obavezna **
+**Ako ```terminal``` je postavljen na ```iTerm``` Ova postavka je obavezna**
 
-'''"iTerm_version": "zastarelog",'' ' ciljanje iTerm 2.14
+```"iTerm_version": "zastarelog",``` ciljanje iTerm 2.14
 
-'''"iTerm_version": "stabilan",'' ' cilja na nove verzije iTerm
+```"iTerm_version": "stabilan",``` cilja na nove verzije iTerm
 
-'''"iTerm_version": "svake noći" ''' ciljanje samo večernjeg gradnje od iTerm
+```"iTerm_version": "svake noći"``` ciljanje samo večernjeg gradnje od iTerm
 
-_This postavka se zanemaruje ako svog terminala je postavljen na '''Terminal.app '''_
+_This postavka se zanemaruje ako svog terminala je postavljen na ```Terminal.app```_
 
 ----
 
-### '''"default_theme": "Homebrew",'' '
+### ```"default_theme": "Homebrew",```
 _This postavlja Terminal tema za sve prozore. _ (Globalne postavke)
 
 Moguće vrednosti su imena profila u prioritete za terminal. iTerm brodovi sa jedan profil pod imenom "Default". OS X Terminal brodova sa nekoliko. Da biste videli imena vidim preference oblasti na terminalu, koristite.
 
 U iTerm profil imena su slova.
 
-** Uverite se da postavite temu imena su važeće. Ako shuttle prolazi teme "Dagoba", a to ne postoji u iTerm, šatl applescripts se povuku na zadani profil. U iTerm ovaj profil se zove '''Default '''.
-Ako ste uklonili '''Default ''' ili ga preimenovali u šatl nećete moći da otvorite svoje command.* *
+**Uverite se da postavite temu imena su važeće. Ako shuttle prolazi teme "Dagoba", a to ne postoji u iTerm, šatl applescripts se povuku na zadani profil. U iTerm ovaj profil se zove ```Default```.
+Ako ste uklonili '''Default ''' ili ga preimenovali u šatl nećete moći da otvorite svoje command.**
 
-Ovu postavku možete zameniti nivo komandu '''"teme" ''' postavke
+Ovu postavku možete zameniti nivo komandu ```"teme"``` postavke
 
 ----
 
-### '''"open_in": "Vrednost",'' '
+### ```"open_in": "Vrednost",```
 _This menja podrazumevanu radnju za kako komande su otvoreni (globalna postavka) _
 
-Moguće vrednosti su ''' kartica ''' ili ''' nova '''.
+Moguće vrednosti su ```kartich``` ili ```nova```.
 
-''' kartica ''' otvara komande u aktivnom terminala na novoj kartici.
+```kartica``` otvara komande u aktivnom terminala na novoj kartici.
 
-''' nova ''' otvara komandu u novom prozoru.
+```nova``` otvara komandu u novom prozoru.
 
-Ovu postavku možete zameniti nivo komandu '''"inTerminal" ''' postavke
-
-----
-
-### '''"show_ssh_config_hosts": vrednost,'' '
-_This menja prilikom raščlanjivanja ssh config. Podrazumevano, šatl će analizirati svoje '''~/.ssh/config ''' datoteku hosts. _ (Globalne postavke)
-
-Moguće vrednosti su ''' laћne ''' ili ''' istina '''
+Ovu postavku možete zameniti nivo komandu ```"inTerminal"``` postavke
 
 ----
 
-### '''"ssh_config_ignore_hosts": ["VALUE", "VALUE"],'' '
-_This će zanemariti domaćini u na ssh config. _ (Globalne postavke)
+### ```"show_ssh_config_hosts": vrednost,```
+_This menja prilikom raščlanjivanja ssh config. Podrazumevano, šatl će analizirati svoje ```~/.ssh/config``` datoteku hosts. _ (Globalne postavke)
+
+Moguće vrednosti su ```laћne``` ili ```istina```
+
+----
+
+### ```"ssh_config_ignore_hosts": ["VALUE", "VALUE"],```
+_This će zanemariti domaćini u na ssh config._ (Globalne postavke)
 
 Moguće vrednosti su domaćini u datoteci config koju želite da zanemarite. Ako imate github.com i git.example.com u tvoj ssh config, ignorirati ih postavite:
 
-'''"ssh_config_ignore_hosts": ["github.com", "git.example.com"],'' '
+```"ssh_config_ignore_hosts": ["github.com", "git.example.com"],```
 
 ----
 
-### '''"ssh_config_ignore_keywords": ["vrednost"],'' '
-_This će zanemariti ključne reči u tvoj ssh config. _ (Globalne postavke)
+### ```"ssh_config_ignore_keywords": ["vrednost"],```
+_This će zanemariti ključne reči u tvoj ssh config._ (Globalne postavke)
 
 Moguće vrednosti su ključne reči u tvoj ssh config koju želite da zanemarite.
 
@@ -122,8 +122,8 @@ Moguće vrednosti su ključne reči u tvoj ssh config koju želite da zanemarite
 ##Command postavke
 Postavke na nivou _Command su jedinstveni za tvoju komandu i će zameniti je globalna postavka equivalent_
 
-### '''"cmd": "Vrednost" '''
-_This je komanda / skriptu koja će biti pokrenuta na terminalu. (Komanda postavljanje) _
+### ```"cmd": "Vrednost"```
+_This je komanda / skriptu koja će biti pokrenuta na terminalu. (Komanda postavljanje)_
 
 Gde je vrednost je komandu ili skriptu.
 ```
