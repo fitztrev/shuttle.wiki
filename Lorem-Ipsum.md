@@ -30,8 +30,8 @@ _Global postavke se mogu zameniti komandu nivoa u postavkama. Koristi globalne p
 ### '''"Uređivač": "Vrednost",'' '
 _This menja aplikaciju koja otvara settings.json za uređivanje (globalna postavka) _
 
-Moguće vrednosti su ''' podrazumevani ''', '''nano ''', ''' Vaj ''', '''vim ''' ili bilo koji terminal baziran urednik.
-''' podrazumevani ''' otvara settings.json u kakav god app je registrovan kao podrazumevani za proširenje '''.json '''
+Moguće vrednosti su ```podrazumevani```, ```nano```, ```Vaj```, ```vim``` ili bilo koji terminal baziran urednik.
+```podrazumevani``` otvara settings.json u kakav god app je registrovan kao podrazumevani za proširenje ```.json````
 ```
 "urednik": "vim",
 ```
