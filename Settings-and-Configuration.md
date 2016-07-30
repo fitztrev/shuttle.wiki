@@ -11,3 +11,5 @@ In this file should be a single line with the path to the JSON settings file.
 ##[Global Settings](https://github.com/fitztrev/shuttle/wiki/Global-Settings)
 
 ##[Command Settings](https://github.com/fitztrev/shuttle/wiki/Command-Settings)
+
+##[SSH Config File Settings](https://github.com/fitztrev/shuttle/wiki/SSH-Config-File-Settings)
