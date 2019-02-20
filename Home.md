@@ -1,4 +1,4 @@
-**Shuttle** - *A simple SSH shortcut menu for macOS*
+**Shuttle** - *A simple shortcut menu for macOS*
 
 # Documentation
 * [What is shuttle and what can I do with it?](https://github.com/fitztrev/shuttle/wiki/What-is-shuttle-and-what-can-I-do-with-it%3F)
