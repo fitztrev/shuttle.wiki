@@ -6,7 +6,8 @@
 ## JSON Path Change
 
 In your home directory create a file called ```~/.shuttle.path```
-In this file should be a single line with the path to the JSON settings file. 
+In this file should be a single line with the path to the JSON settings file. Example:
+```/Users/me/Desktop/shuttle.json```
 
 ## [Global Settings](https://github.com/fitztrev/shuttle/wiki/Global-Settings)
 
