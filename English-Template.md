@@ -3,7 +3,7 @@ _To make page creation easier you will only make one page and all content will b
 **Shuttle** - *A simple SSH shortcut menu for macOS*
 
 #Documentation
-##What is shuttle?
+##什么是shuttle?
 Shuttle is an app which mainly launches terminal based commands. Commands live in the shuttle.json file. 
 
 Shuttle was created by [Trevor Fitzgerald](https://github.com/fitztrev) and inspired by [SSHMenu](http://sshmenu.sourceforge.net/), the GNOME applet for Linux.
